@@ -13,3 +13,6 @@ This file lists all the updates made to our CS Plushy Shop project.
 -20/09/2026 - 6:47 AM -V1.4- Added color to error texts and added clearscreen
 
 -23/10/2026 - 7:45 AM -V1.45- Attempt at updating the changelog, Project pdf, and otther issues
+
+-22/11/2026 - 9:07 PM -V1.5- Updated project pdf with flowchart
+
