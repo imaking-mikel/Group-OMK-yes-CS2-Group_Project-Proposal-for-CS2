@@ -20,3 +20,5 @@ This file lists all the updates made to our CS Plushy Shop project.
 
 -02/12/2026 - 9:03 PM -V1.6- Added the very final updates to the project pdf
 
+-20/12/2026 - 10:09 AM -V1.7- Added an initial submission for the project for feedback
+
